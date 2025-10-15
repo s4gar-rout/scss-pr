@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 0.1vw;
+
+  section {
+    height: 100%;
+    flex-grow: 1;
+
+    background-size: cover;
+    background-position: center;
+    transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+    cursor: pointer;
+  }
+  section:hover {
+    flex-grow: 2;
+  }
+  section:nth-child(1) {
+    background-image: url(./images/2026-Aston-Martin-DB12-S-002-2800p.jpg);
+  }
+  section:nth-child(2) {
+    background-image: url(./images/2026-Ford-Mustang-GTD-Liquid-Carbon-002-2800p.jpg);
+  }
+  section:nth-child(3) {
+    background-image: url(./images/2026-Ford-Mustang-GTD-Liquid-Carbon-004-2800p.jpg);
+  }
+  section:nth-child(4) {
+    background-image: url(./images/2026-Honda-Prelude-003-2800p.jpg);
+  }
+  section:nth-child(5) {
+    background-image: url(./images/2026-Shelby-Super-Snake-R-002-2800p.jpg);
+  }
+}
